@@ -12,3 +12,5 @@
 .icon{display:inline-block;width:.9em;height:.9em;flex:0 0 auto;vertical-align:-.08em;overflow:visible}.icon-arrow path{vector-effect:non-scaling-stroke}.icon-spark path{fill:currentColor}
 
 
+/* Keep inline SVG marks tied to the local type size, even if host styles target every SVG. */
+svg.icon{display:inline-block!important;width:.9em!important;height:.9em!important;max-width:.9em!important;max-height:.9em!important;min-width:0!important;min-height:0!important;flex:0 0 .9em;vertical-align:-.08em;overflow:visible}
